@@ -7,10 +7,10 @@
 
 - 🔭 I’m currently working on NAUKRI JOB PORTAL WITH 7 PANELS
 - 👯 I’m looking to collaborate on **Open Source React Projects**
-- 🌱 I’m currently learning ** I’m currently learning Data Structures & Algorithms in C++, and diving into Machine Learning and AI**
+- 🌱 I’m currently learning ** I’m currently diving into Machine Learning and AI**
 - 💬 Ask me about **DSA basics, core CS concepts, and frontend technologies and backend database technologies**
 - 📫 How to reach me **shuklamanya99@gmail.com or work.shuklamanya@gmail.com**
-- 👨‍💻 All of my projects are available at ** https://github.com/MANYA-SHUKLA/PORTFOLIO**
+- 👨‍💻 All of my projects are available at ** [https://github.com/MANYA-SHUKLA/PORTFOLIO](https://github.com/MANYA-SHUKLA/amazingportfolio)**
 - 📄 Know about my experiences **[https://drive.google.com/file/d/15uK65MX0OIUMUkMaJXpfbIz0Q7myqIdU/view?usp=sharing](https://docs.google.com/document/d/1lTCFnN52DzzxgNiTpGpxFPbuqxaIBu6WkuEr2IVHQuY/edit?usp=sharing)**
 - ⚡ Fun fact ** I turn coffee into clean UI code ☕✨**
 
